@@ -4,3 +4,14 @@
 @media(max-width:520px){header{padding:15px 14px}.brand{font-size:18px}.brand-icon{width:36px;height:36px}main{padding:10px 14px 35px}.grid{grid-template-columns:1fr}.hero{padding:22px}.card .art{aspect-ratio:2}.story-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.story-card .pad{padding:11px}.story-card h3{font-size:16px}.pad{padding:17px}.hero .lead{font-size:14px}.two{grid-template-columns:1fr}.btn,.quiet,.outline{padding:10px 13px}.script{padding:18px}.history-item{align-items:start;flex-wrap:wrap}}
 .has-art{background-image:none}
 .has-art::before{content:"";position:absolute;width:100%;aspect-ratio:1;left:0;top:50%;transform:translateY(-50%);background-image:url('art.png');background-repeat:no-repeat;background-size:400% 400%;background-position:var(--ax,0%) var(--ay,0%)}
+
+/* V1.1 local practice indicators */
+.local-metrics{margin:16px 0;text-align:left;border-top:1px solid var(--line);padding-top:16px}
+.local-metrics h4{font-family:var(--serif);font-size:18px;margin:0 0 12px;display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}.local-metrics h4 span{font:12px var(--sans);color:var(--muted)}
+.metric-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.metric{background:#edf2eb;border:1px solid #e0e7de;border-radius:12px;padding:10px;min-width:0;overflow-wrap:anywhere}
+.metric span,.metric small{display:block;font-size:11px;color:var(--muted);line-height:1.45}
+.metric strong{display:block;font-family:var(--serif);font-weight:700;color:var(--green);font-size:clamp(18px,2.5vw,25px);line-height:1.5}
+.wave-caption{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:11px;color:var(--muted);margin:12px 0 2px}
+.wave{display:flex;align-items:center;justify-content:space-between;gap:1px;height:54px;border-radius:9px;padding:5px;background:#f1f4ef;overflow:hidden}.wave i{display:block;flex:1;min-width:0;border-radius:3px;background:#568b76}.wave i.wave-pause{background:#c99a50;min-height:4px}
+.review-words{margin:12px 0}.review-words strong{font-size:13px}.word-chips{display:flex;flex-wrap:wrap;gap:5px;margin:7px 0}.word-chips span{background:#f7ecd5;border:1px solid #ebd8a9;border-radius:7px;color:#805a22;padding:4px 7px;font-size:12px}.word-chips small{font-size:10px;color:#805a22}.insight-note{margin:12px 0 0;color:var(--muted);padding:10px;background:#f5f1e8;border-radius:8px;line-height:1.55}.pause-list{margin-top:10px}
